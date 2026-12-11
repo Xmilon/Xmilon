@@ -12,3 +12,4 @@ Most of my time goes into [Sunrise](https://github.com/sunrise-org/sunrise), Min
 - [omarchy-dotfiles](https://github.com/Xmilon/omarchy-dotfiles): my desktop, if you want it
 
 Started out with Java mods for 1.21.1 on Fabric and NeoForge. Some of those are still around here somewhere.
+
