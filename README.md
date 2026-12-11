@@ -1,15 +1,52 @@
-Most of my time goes into [Sunrise](https://github.com/sunrise-org/sunrise), Minecraft: Java Edition rewritten in Rust and checked against vanilla. The rest goes into making mods, and into fixing whatever I broke on my Linux box that week.
+<img align="left" width="200" src="assets/deftones-cat.webp" alt="The Deftones cat, spinning">
 
-**Sunrise mods and libraries**
-- [irons-spellbooks-sunrise](https://github.com/Xmilon/irons-spellbooks-sunrise): Iron's Spells 'n Spellbooks for Sunrise
-- [jade-sunrise](https://github.com/Xmilon/jade-sunrise): Jade's what-am-I-looking-at overlay for Sunrise
-- [sunrise-libs](https://github.com/Xmilon/sunrise-libs) and [sunrise-geckolib](https://github.com/Xmilon/sunrise-geckolib): Curios, owo-ui, playerAnimator and GeckoLib, so the bigger mods have something to stand on
+### Hey!
 
-**Linux stuff**
-- [proton-porter](https://github.com/Xmilon/proton-porter): add Windows games to Steam with Proton, loader DLLs and saves included
+⛏️ I'm **Cri**.
+
+🦀 Rewriting Minecraft in Rust at [**@sunrise-org**](https://github.com/sunrise-org).
+
+🐍 Made [**CraftPy**](https://www.curseforge.com/minecraft/mc-mods/craftpy): Python inside Minecraft.
+
+🐧 Otherwise, breaking my Linux setup.
+
+[![CurseForge](https://img.shields.io/curseforge/dt/1749800?style=flat&label=CraftPy%20downloads&labelColor=545454&color=313131)](https://www.curseforge.com/minecraft/mc-mods/craftpy) [![Minecraft](https://img.shields.io/badge/minecraft-26.3%20in%20rust-313131?style=flat&labelColor=545454)](https://github.com/sunrise-org/sunrise) [![Arch](https://img.shields.io/badge/arch-btw-313131?style=flat&labelColor=545454)](https://github.com/Xmilon/omarchy-dotfiles)
+
+<br clear="left">
+
+#### ⛏️ Mods
+
+<a href="https://www.curseforge.com/minecraft/mc-mods/craftpy"><img src="assets/banner-craftpy.png" alt="CraftPy" height="80"></a>
+<br>Java · <em>Write Minecraft mods in Python, right inside the game. NeoForge 1.21.1.</em>
+
+<a href="https://github.com/sunrise-org/sunrise"><img src="assets/banner-sunrise.png" alt="Sunrise" height="80"></a>
+<br>Rust · <em>Minecraft: Java Edition 26.3, rewritten from scratch and checked against vanilla.</em>
+
+<a href="https://github.com/Xmilon/Irons-Spells-n-Spellbooks-Fabric-Port"><img src="assets/banner-spellbooks.png" alt="Spellbooks" height="80"></a>
+<br>Java · <em>Iron's Spells 'n Spellbooks (by iron431), ported to Fabric 1.21.1.</em>
+
+<details>
+<summary><b>🐧 Linux stuff</b></summary>
+<br>
+
+<a href="https://github.com/Xmilon/proton-porter"><img src="assets/banner-proton.png" alt="proton-porter" height="80"></a>
+<br>Python · <em>Add Windows games to Steam with Proton. Loader DLLs and saves sorted out.</em>
+
 - [appimage-integrator](https://github.com/Xmilon/appimage-integrator): right-click an AppImage, get a real app in the launcher
 - [zedpp](https://github.com/Xmilon/zedpp): Zed with my add-ons built in
 - [omarchy-dotfiles](https://github.com/Xmilon/omarchy-dotfiles): my desktop, if you want it
 
-Started out with Java mods for 1.21.1 on Fabric and NeoForge. Some of those are still around here somewhere.
+</details>
 
+#### ⚡ Stats
+
+```diff
+@@ github.com/Xmilon @@
++ 786,917 lines added
+- 125,764 lines removed
++ 717 commits this year
++ 297 pull requests
+- 1 working Linux install
+```
+
+<sub>Cat © Deftones.</sub>
