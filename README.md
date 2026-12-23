@@ -8,6 +8,8 @@
 
 🐍 Made [**CraftPy**](https://www.curseforge.com/minecraft/mc-mods/craftpy): Python inside Minecraft.
 
+📱 Made [**XLauncher**](https://github.com/Xmilon/XLauncher): your own iPhone apps, no Mac needed.
+
 🐧 Otherwise, breaking my Linux setup.
 
 [![CurseForge](https://img.shields.io/curseforge/dt/1749800?style=flat&label=CraftPy%20downloads&labelColor=545454&color=313131)](https://www.curseforge.com/minecraft/mc-mods/craftpy) [![Minecraft](https://img.shields.io/badge/minecraft-26.3%20in%20rust-313131?style=flat&labelColor=545454)](https://github.com/sunrise-org/sunrise) [![Arch](https://img.shields.io/badge/arch-btw-313131?style=flat&labelColor=545454)](https://github.com/Xmilon/omarchy-dotfiles)
@@ -24,6 +26,21 @@
 
 <a href="https://github.com/Xmilon/Irons-Spells-n-Spellbooks-Fabric-Port"><img src="assets/banner-spellbooks.png" alt="Spellbooks" height="80"></a>
 <br>Java · <em>Iron's Spells 'n Spellbooks (by iron431), ported to Fabric 1.21.1.</em>
+
+<details open>
+<summary><b>📱 iPhone stuff</b></summary>
+<br>
+
+<a href="https://github.com/Xmilon/XLauncher"><img src="assets/banner-xlauncher.png" alt="XLauncher" height="80"></a>
+<br>Swift · <em>Run your own iPhone apps inside one app, with a free Apple account. No jailbreak, no Mac.</em>
+
+- JIT for emulators and games, with the debugger built in
+- Apps stay open, with a switcher and the Dynamic Island
+- Tweaks: add `.deb` files to an app, or send them from Linux with `iosxinject` (next release)
+- Claude can tap, type and open apps on the phone
+- It updates and renews itself · [get the `.ipa`](https://github.com/Xmilon/XLauncher/releases/latest)
+
+</details>
 
 <details>
 <summary><b>🐧 Linux stuff</b></summary>
@@ -42,10 +59,10 @@
 
 ```diff
 @@ github.com/Xmilon @@
-+ 786,917 lines added
-- 125,764 lines removed
-+ 717 commits this year
-+ 297 pull requests
++ 910,238 lines added
+- 153,996 lines removed
++ 1,046 commits
++ 298 pull requests
 - 1 working Linux install
 ```
 
