@@ -2,7 +2,7 @@
 import json, re, subprocess, sys
 
 # My private repositories, counted by hand on 2026-12-23: the workflow's token cannot see them.
-PRIVATE = {"added": 260452, "removed": 36089, "commits": 112}
+PRIVATE = {"added": 260452, "removed": 36089, "commits": 112, "pull requests": 30}
 
 def ask(query, **values):
     command = ["gh", "api", "graphql", "-f", "query=" + query]
@@ -55,7 +55,8 @@ for repo in user["repositoriesContributedTo"]["nodes"] + user["repositories"]["n
         total["added"] += commit["additions"]
         total["removed"] += commit["deletions"]
         total["commits"] += 1
+total["pull requests"] += user["pullRequests"]["totalCount"]
 readme = open("README.md", encoding="utf-8").read()
-readme = replaced(readme, {"lines added": total["added"], "lines removed": total["removed"], "commits": total["commits"], "pull requests": user["pullRequests"]["totalCount"]})
+readme = replaced(readme, {"lines added": total["added"], "lines removed": total["removed"], "commits": total["commits"], "pull requests": total["pull requests"]})
 open("README.md", "w", encoding="utf-8").write(readme)
-print(total, user["pullRequests"]["totalCount"])
+print(total)
