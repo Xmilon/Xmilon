@@ -59,10 +59,10 @@
 
 ```diff
 @@ github.com/Xmilon @@
-+ 910,342 lines added
-- 154,000 lines removed
-+ 1,047 commits
-+ 268 pull requests
++ 910,346 lines added
+- 154,003 lines removed
++ 1,048 commits
++ 298 pull requests
 - 1 working Linux install
 ```
 
