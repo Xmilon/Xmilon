@@ -8,7 +8,7 @@
 
 🐍 Made [**CraftPy**](https://www.curseforge.com/minecraft/mc-mods/craftpy): Python inside Minecraft.
 
-📱 Made [**XLauncher**](https://github.com/Xmilon/XLauncher): your own iPhone apps, no Mac needed.
+📱 Made [**XIDE**](https://github.com/Xmilon/XIDE) and [**XLauncher**](https://github.com/Xmilon/XLauncher): build your own iPhone apps and run them, no Mac needed.
 
 🐧 Otherwise, breaking my Linux setup.
 
@@ -30,6 +30,13 @@
 <details open>
 <summary><b>📱 iPhone stuff</b></summary>
 <br>
+
+<a href="https://github.com/Xmilon/XIDE"><img src="assets/banner-xide.png" alt="XIDE" height="80"></a>
+<br>Swift · <em>Write iPhone apps on Linux or Windows, press Run, and they open on your real iPhone. Based on Ycode.</em>
+
+- SwiftUI and UIKit apps, games, widgets and tweaks, right from New Project
+- Runs your app inside XLauncher, no Apple sign-in needed for that
+- [get it for Linux and Windows](https://github.com/Xmilon/XIDE/releases/latest)
 
 <a href="https://github.com/Xmilon/XLauncher"><img src="assets/banner-xlauncher.png" alt="XLauncher" height="80"></a>
 <br>Swift · <em>Run your own iPhone apps inside one app, with a free Apple account. No jailbreak, no Mac.</em>
