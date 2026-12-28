@@ -2,7 +2,7 @@
 
 ### Hey!
 
-⛏️ I'm **Cri**.
+⛏️ I'm **Xmilon**.
 
 🦀 Rewriting Minecraft in Rust at [**@sunrise-org**](https://github.com/sunrise-org).
 
